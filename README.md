@@ -13,7 +13,7 @@
 
 **城中村哈姆雷特**
 
-🏔️国立台湾大学、国立清华大学、西南联大、 南华大学（台湾）、中山大学（台湾）、新加坡国立大学、南洋理工、早稻田、东京大学，中央研究院（台湾）以及斯坦福、哈佛、剑桥、MIT世界级重点高校及科研机构，社科、经济、数学、博弈论、哲学、系统工程类学术论文等知识库。（v1.0）
+🏔️国立台湾大学、国立清华大学、国立西南联合大学、 南华大学（台湾）、中山大学（台湾）、新加坡国立大学、南洋理工、早稻田、东京大学，中央研究院（台湾）以及斯坦福、哈佛、剑桥、MIT世界级重点高校及科研机构，社科、经济、数学、博弈论、哲学、系统工程类学术论文等知识库。（v1.0）
 
 🌊深度整合全球顶尖学术、金融与教育资源：学术板块汇聚 JSTOR、Taylor & Francis、剑桥大学出版社等权威平台的论文，并接入 Z-Library 影子图书馆的海量电子书；教育板块收录香港、新加坡、英国等地的原版教材与教学大纲；金融板块则聚合香橼、摩根、野村等顶级机构的深度研报，只为打破信息孤岛，构建知识平权普惠知识库。(v2.0)
 
@@ -64,8 +64,13 @@
 ## Contributors
 
 > [!important]
-> 可使用 https://contrib.rocks 生成 Contributors 图表。由于 git 历史过大，导致生成内容缺失，故不再展示。
+> 可使用 https://contrib.rocks 生成 Contributors 图表。由于 git 历史过大，曾重置历史记录，导致生成 Contributors 名单丢失，故不再展示。
 
-最后，感谢所有参与 PR 的朋友。
+最后，感谢所有曾参与 PR 的朋友。
+
+<p align="center">
+<a href="https://gitranks.com/profile/hoochanlon"><img src="https://gitranks.com/badge/user/hoochanlon/profile-card.svg?scheme=violet" alt="hoochanlon on GitRanks: profile"></a>
+</p>
+
 
 
