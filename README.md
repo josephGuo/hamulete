@@ -1,6 +1,6 @@
 # *Hamlet of China’s Slums*
 
-<img width="1760" height="576" src="https://github.com/user-attachments/assets/5c640cf3-4bb7-47ff-ad80-ee68027fc56f" />
+<img width="1760" height="576" src="./public/assets/imgs/hamuleite.jpg" />
 
 > Shakespeare, W. (1992). *Hamlet* (A. R. Braunmuller, Ed.). Cambridge University Press.
 > 
@@ -26,6 +26,15 @@
   <img width="260" alt="tw_u" src="https://github.com/user-attachments/assets/f521ba8a-a6e6-494c-97a7-883d8aebfa4c" />
 </p>
 <br>
+
+<p align="right" href="https://hatscripts.github.io/circle-flags/">
+<img src="https://hatscripts.github.io/circle-flags/flags/us.svg" width="48" />
+<img src="https://hatscripts.github.io/circle-flags/flags/gb.svg" width="48" />
+<img src="./public/assets/flags/hk(1959-1997).svg" width="48" />
+<img src="https://hatscripts.github.io/circle-flags/flags/sg.svg" width="48" />
+<img src="https://hatscripts.github.io/circle-flags/flags/jp.svg" width="48" />
+<img src="https://hatscripts.github.io/circle-flags/flags/tw.svg" width="48" />
+</p>
 
 > [!tip]
 > 知识，本就不该被束之高阁。把学术带到每一个角落：给中小学生以启蒙，给底层劳动者以新知；我们致力于知识面前人人平等，消除因社会阶级、家庭资本所导致的不可及的信息差，成为每个人触手可及的光。
@@ -64,13 +73,9 @@
 ## Contributors
 
 > [!caution]
-> 由于 git 历史过大，曾重置历史记录，导致生成 [Contributors](https://contrib.rocks) 名单丢失，故不再展示。
+> 由于 git 历史过大，曾重置历史记录，导致生成 [Contributors](https://contrib.rocks) 名单丢失，故不再展示，为此深表歉意。
 
 最后，感谢所有曾参与 PR 的朋友。
-
-<p align="center">
-<a href="https://gitranks.com/profile/hoochanlon"><img src="https://gitranks.com/badge/user/hoochanlon/profile-card.svg?scheme=violet" alt="hoochanlon on GitRanks: profile"></a>
-</p>
 
 
 
