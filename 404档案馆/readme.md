@@ -1,6 +1,8 @@
 ## 女皇逝去的紫荆花
 
+<!--
 <a><img align="right" src="../public/assets/flags/Flag_of_Hong_Kong_(1959–1997).png" width="370 " height="270" /></a>
+-->
 
 > 知己一声拜拜远去这都市，要靠伟大同志搞搞新意思。照买照卖楼花处处有单位，但是旺角可能要换换名字。
 > 
@@ -38,6 +40,10 @@
 > この文章は井上紅梅訳の[『阿Ｑ正伝·第四章 恋愛の悲劇』](https://www.aozora.gr.jp/cards/001124/files/42934_16419.html)
 
 #### 台湾
+
+<!--
+<a><img align="right" src="../public/assets/flags/tw.svg" width="370 " height="220" /></a>
+-->
 
 > 暗時呀廟口聽大人澎風 叔公講日本時代他尚界勇 姨婆唱著望春風　彼就是我的故鄉
 >
